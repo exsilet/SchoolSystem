@@ -49,28 +49,14 @@ public class ClassesController : ControllerBase
     [HttpPut("{id}")]
     public async Task<IActionResult> UpdateClass(int id, CreateClassDto updateClassDto)
     {
-        try
-        {
-            await _classService.UpdateClassAsync(id, updateClassDto);
-            return NoContent();
-        }
-        catch (NotFoundException)
-        {
-            return NotFound();
-        }
+        await _classService.UpdateClassAsync(id, updateClassDto);
+        return NoContent();
     }
 
     [HttpDelete("{id}")]
     public async Task<IActionResult> DeleteClass(int id)
     {
-        try
-        {
-            await _classService.DeleteClassAsync(id);
-            return NoContent();
-        }
-        catch (NotFoundException)
-        {
-            return NotFound();
-        }
+        await _classService.DeleteClassAsync(id);
+        return NoContent();
     }
 }

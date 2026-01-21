@@ -1,4 +1,6 @@
+using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.EntityFrameworkCore;
+using SchoolSystem.API.Middlewares;
 using SchoolSystem.Application.Services;
 using SchoolSystem.Infrastructure.Data;
 
@@ -15,6 +17,7 @@ builder.Services.AddScoped<IClassService, ClassService>();
 
 var app = builder.Build();
 
+app.UseMiddleware<ExceptionHandlingMiddleware>();
 
 if (app.Environment.IsDevelopment())
 {
