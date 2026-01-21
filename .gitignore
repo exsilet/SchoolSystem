@@ -1,0 +1,44 @@
+## .gitignore для .NET проекта
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+.vscode/
+*.suo
+*.user
+
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+out/
+
+# NuGet
+[Nn]u[Gg]et/
+*.nuproj
+*.nupkg
+packages/
+
+# Local settings
+appsettings.Development.json
+appsettings.Local.json
+
+# Docker 
+docker-compose.override.yml
+
+# Logs
+*.log
+*.log.*
+
+# Temp files
+*.tmp
+*.temp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
